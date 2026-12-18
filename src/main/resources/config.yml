@@ -1,0 +1,25 @@
+# Chat format. Placeholders: {prefix} {name} {message}
+chat-format: "{prefix}{name}&7: &f{message}"
+
+# Also show the prefix in the TAB list
+tablist-prefix: true
+
+# Short names used in /per, /addper, /addrank.
+# Anything not listed here is treated as a literal permission node.
+# IMPORTANT: change the "zone" / "showcoordinates" nodes to the real
+# permission nodes of the plugin that provides those features.
+permission-aliases:
+  tp:
+    - minecraft.command.teleport
+    - essentials.tp
+  gamemode:
+    - minecraft.command.gamemode
+    - essentials.gamemode
+  kick:
+    - minecraft.command.kick
+  ban:
+    - minecraft.command.ban
+  zone:
+    - "zone.*"
+  showcoordinates:
+    - zone.showcoordinates

@@ -1,0 +1,41 @@
+name: RankManager
+main: com.rankmanager.RankPlugin
+version: 1.0.0
+api-version: '1.13'
+description: Custom ranks, prefixes, timed ranks and permissions.
+commands:
+  setrank:
+    description: Give a preset rank to a player (optionally timed)
+    usage: /setrank <rank> <player> [duration e.g. 30d]
+  setprefix:
+    description: Give a player a custom prefix
+    usage: /setprefix <player> <prefix | off>
+    aliases: [setrankprefix]
+  per:
+    description: Give a permission to a player
+    usage: /per <player> <permission | alias>
+  unper:
+    description: Remove a personal permission from a player
+    usage: /unper <player> <permission | alias>
+  addrank:
+    description: Add a permission group (e.g. zone) to a preset rank
+    usage: /addrank <rank> <group>
+  addper:
+    description: Add a permission to a preset rank
+    usage: /addper <rank> <permission | alias>
+  removerank:
+    description: Remove a player's rank
+    usage: /removerank <player> [all]
+  createrank:
+    description: Create a new preset rank
+    usage: /createrank <rank> <prefix>
+  rank:
+    description: Rank utilities
+    usage: /rank list
+  player:
+    description: Player rank utilities
+    usage: /player rank list
+permissions:
+  rankmanager.admin:
+    description: Use all RankManager commands
+    default: op

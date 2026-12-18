@@ -1,0 +1,28 @@
+# Preset ranks. Used with /setrank <rank> <player> [duration]
+# permissions / groups entries can be aliases from config.yml or literal nodes.
+# Prefix with "-" to deny (example: "-tp").
+ranks:
+  police:
+    prefix: "&7[&bPolice&7] "
+    permissions: []
+    groups: []
+  admin:
+    prefix: "&7[&cAdmin&7] "
+    permissions: [tp, gamemode, kick, ban]
+    groups: []
+  mod:
+    prefix: "&7[&2Mod&7] "
+    permissions: [tp, kick]
+    groups: []
+  helper:
+    prefix: "&7[&aHelper&7] "
+    permissions: [tp]
+    groups: []
+  builder:
+    prefix: "&7[&6Builder&7] "
+    permissions: [gamemode]
+    groups: []
+  vip:
+    prefix: "&7[&eVIP&7] "
+    permissions: []
+    groups: []
